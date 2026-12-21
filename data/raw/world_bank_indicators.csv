@@ -88,21 +88,21 @@ DEU,Germany,2007,GDP per capita (current US$),NY.GDP.PCAP.CD,42350.9217211489
 DEU,Germany,2008,GDP per capita (current US$),NY.GDP.PCAP.CD,46379.1647953479
 DEU,Germany,2009,GDP per capita (current US$),NY.GDP.PCAP.CD,42471.8868625226
 DEU,Germany,2010,GDP per capita (current US$),NY.GDP.PCAP.CD,42396.9665976293
-DEU,Germany,2011,GDP per capita (current US$),NY.GDP.PCAP.CD,47630.9761883572
-DEU,Germany,2012,GDP per capita (current US$),NY.GDP.PCAP.CD,44718.0159214069
-DEU,Germany,2013,GDP per capita (current US$),NY.GDP.PCAP.CD,47206.8353514242
-DEU,Germany,2014,GDP per capita (current US$),NY.GDP.PCAP.CD,48959.5991203133
-DEU,Germany,2015,GDP per capita (current US$),NY.GDP.PCAP.CD,41929.7549110722
-DEU,Germany,2016,GDP per capita (current US$),NY.GDP.PCAP.CD,42948.9381932694
-DEU,Germany,2017,GDP per capita (current US$),NY.GDP.PCAP.CD,45553.9341495339
-DEU,Germany,2018,GDP per capita (current US$),NY.GDP.PCAP.CD,48916.1686612154
-DEU,Germany,2019,GDP per capita (current US$),NY.GDP.PCAP.CD,47656.199739747
-DEU,Germany,2020,GDP per capita (current US$),NY.GDP.PCAP.CD,47394.8734504469
-DEU,Germany,2021,GDP per capita (current US$),NY.GDP.PCAP.CD,52349.2459994422
-DEU,Germany,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,50506.5179638543
-DEU,Germany,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,54776.7668235491
-DEU,Germany,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,56103.7323182554
-DEU,Germany,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,60496.4350820414
+DEU,Germany,2011,GDP per capita (current US$),NY.GDP.PCAP.CD,47636.1781399525
+DEU,Germany,2012,GDP per capita (current US$),NY.GDP.PCAP.CD,44740.3806803056
+DEU,Germany,2013,GDP per capita (current US$),NY.GDP.PCAP.CD,47256.2410706527
+DEU,Germany,2014,GDP per capita (current US$),NY.GDP.PCAP.CD,49025.2182742941
+DEU,Germany,2015,GDP per capita (current US$),NY.GDP.PCAP.CD,42027.0060052187
+DEU,Germany,2016,GDP per capita (current US$),NY.GDP.PCAP.CD,43078.7846643767
+DEU,Germany,2017,GDP per capita (current US$),NY.GDP.PCAP.CD,45728.1896227725
+DEU,Germany,2018,GDP per capita (current US$),NY.GDP.PCAP.CD,49151.9157546721
+DEU,Germany,2019,GDP per capita (current US$),NY.GDP.PCAP.CD,47930.3662362369
+DEU,Germany,2020,GDP per capita (current US$),NY.GDP.PCAP.CD,47765.0257199702
+DEU,Germany,2021,GDP per capita (current US$),NY.GDP.PCAP.CD,52786.3971898491
+DEU,Germany,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,50775.420839119
+DEU,Germany,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,55239.1998835174
+DEU,Germany,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,56855.0272827595
+DEU,Germany,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,61283.111169914
 IND,India,2000,GDP per capita (current US$),NY.GDP.PCAP.CD,442.750218937263
 IND,India,2001,GDP per capita (current US$),NY.GDP.PCAP.CD,450.357900514128
 IND,India,2002,GDP per capita (current US$),NY.GDP.PCAP.CD,469.149928973927
@@ -125,10 +125,10 @@ IND,India,2018,GDP per capita (current US$),NY.GDP.PCAP.CD,1966.25455171679
 IND,India,2019,GDP per capita (current US$),NY.GDP.PCAP.CD,2041.42863698585
 IND,India,2020,GDP per capita (current US$),NY.GDP.PCAP.CD,1907.04251637669
 IND,India,2021,GDP per capita (current US$),NY.GDP.PCAP.CD,2239.61384367482
-IND,India,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,2279.98145719369
-IND,India,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,2434.44826340989
-IND,India,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,2591.9916607122
-IND,India,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,2702.47987141553
+IND,India,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,2285.16465192042
+IND,India,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,2441.95535031146
+IND,India,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,2591.27580724352
+IND,India,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,2670.30209540351
 IDN,Indonesia,2000,GDP per capita (current US$),NY.GDP.PCAP.CD,763.711124950924
 IDN,Indonesia,2001,GDP per capita (current US$),NY.GDP.PCAP.CD,732.307093405708
 IDN,Indonesia,2002,GDP per capita (current US$),NY.GDP.PCAP.CD,881.002913569131
@@ -154,7 +154,7 @@ IDN,Indonesia,2021,GDP per capita (current US$),NY.GDP.PCAP.CD,4287.17313995098
 IDN,Indonesia,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,4730.83484836107
 IDN,Indonesia,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,4876.2992959843
 IDN,Indonesia,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,4925.43644992666
-IDN,Indonesia,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,5059.62596411213
+IDN,Indonesia,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,5059.62596404457
 JPN,Japan,2000,GDP per capita (current US$),NY.GDP.PCAP.CD,39752.937397755
 JPN,Japan,2001,GDP per capita (current US$),NY.GDP.PCAP.CD,34910.166403687
 JPN,Japan,2002,GDP per capita (current US$),NY.GDP.PCAP.CD,33315.9165174962
@@ -207,11 +207,11 @@ USA,United States,2022,GDP per capita (current US$),NY.GDP.PCAP.CD,78008.6895811
 USA,United States,2023,GDP per capita (current US$),NY.GDP.PCAP.CD,82586.7847707894
 USA,United States,2024,GDP per capita (current US$),NY.GDP.PCAP.CD,86169.6641581917
 USA,United States,2025,GDP per capita (current US$),NY.GDP.PCAP.CD,90026.5163005744
-BGD,Bangladesh,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.0710394230507683
-BGD,Bangladesh,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.129807973947512
-BGD,Bangladesh,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.13992028850905
-BGD,Bangladesh,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.163877665498048
-BGD,Bangladesh,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.199036333744363
+BGD,Bangladesh,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.0710394231
+BGD,Bangladesh,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.1298079739
+BGD,Bangladesh,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.1399202885
+BGD,Bangladesh,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.1638776655
+BGD,Bangladesh,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.1990363337
 BGD,Bangladesh,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.241600007
 BGD,Bangladesh,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.0
 BGD,Bangladesh,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.799999952
@@ -232,12 +232,12 @@ BGD,Bangladesh,2021,Individuals using the Internet (% of population),IT.NET.USER
 BGD,Bangladesh,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,41.61650085
 BGD,Bangladesh,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,44.50274195
 BGD,Bangladesh,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,53.42171316
-BRA,Brazil,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.87068515854108
-BRA,Brazil,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.52849486902851
-BRA,Brazil,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,9.14942508560748
-BRA,Brazil,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,13.2075861035303
-BRA,Brazil,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,19.073672274442
-BRA,Brazil,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,21.022747248827
+BRA,Brazil,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.8706851585
+BRA,Brazil,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.528494869
+BRA,Brazil,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,9.1494250856
+BRA,Brazil,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,13.2075861035
+BRA,Brazil,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,19.0736722744
+BRA,Brazil,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,21.0227472488
 BRA,Brazil,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,28.17840004
 BRA,Brazil,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,30.87999916
 BRA,Brazil,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,33.83
@@ -246,24 +246,25 @@ BRA,Brazil,2010,Individuals using the Internet (% of population),IT.NET.USER.ZS,
 BRA,Brazil,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,45.69
 BRA,Brazil,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,48.56
 BRA,Brazil,2013,Individuals using the Internet (% of population),IT.NET.USER.ZS,51.04
-BRA,Brazil,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,54.5510018796392
-BRA,Brazil,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,58.3279517340924
-BRA,Brazil,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,60.8725400681261
-BRA,Brazil,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,67.4712845236305
-BRA,Brazil,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,70.4342825404361
-BRA,Brazil,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,73.9124399133589
+BRA,Brazil,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,54.5510018796
+BRA,Brazil,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,58.3279517341
+BRA,Brazil,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,60.8725400681
+BRA,Brazil,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,67.4712845236
+BRA,Brazil,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,70.4342825404
+BRA,Brazil,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,73.9124399134
 BRA,Brazil,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,81.34269353
 BRA,Brazil,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,80.68989314
 BRA,Brazil,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,80.52775094
 BRA,Brazil,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.15060238
 BRA,Brazil,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.46347227
-CHN,China,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.77591320677415
-CHN,China,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.63965021485872
-CHN,China,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.59570433077551
+BRA,Brazil,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.92315026
+CHN,China,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.7759132068
+CHN,China,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.6396502149
+CHN,China,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.5957043308
 CHN,China,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,6.2
 CHN,China,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,7.3
-CHN,China,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,8.52325700269541
-CHN,China,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,10.5231526193851
+CHN,China,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,8.5232570027
+CHN,China,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,10.5231526194
 CHN,China,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,16.0
 CHN,China,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,22.6
 CHN,China,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,28.9
@@ -276,15 +277,15 @@ CHN,China,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,5
 CHN,China,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,53.2
 CHN,China,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,54.3
 CHN,China,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,65.35839844
-CHN,China,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.080881297515
+CHN,China,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.0808812975
 CHN,China,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,70.05275998
 CHN,China,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,73.05323517
 CHN,China,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,75.61131603
-CHN,China,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,90.6
+CHN,China,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,77.48267325
 CHN,China,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,92.0
-CHN,China,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.6
-DEU,Germany,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,30.2163466048889
-DEU,Germany,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,31.650939416316
+CHN,China,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.8
+DEU,Germany,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,30.2163466049
+DEU,Germany,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,31.6509394163
 DEU,Germany,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,48.82
 DEU,Germany,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,55.9
 DEU,Germany,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.73
@@ -294,27 +295,28 @@ DEU,Germany,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS
 DEU,Germany,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,78.0
 DEU,Germany,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,79.0
 DEU,Germany,2010,Individuals using the Internet (% of population),IT.NET.USER.ZS,82.0
-DEU,Germany,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,81.26999953602
-DEU,Germany,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,82.3499984738392
+DEU,Germany,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,81.269999536
+DEU,Germany,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,82.3499984738
 DEU,Germany,2013,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.17
-DEU,Germany,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,86.1937006578756
-DEU,Germany,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.5897993525767
-DEU,Germany,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.1652066441212
-DEU,Germany,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.3941537010844
-DEU,Germany,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.037112092841
-DEU,Germany,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.1345169091916
+DEU,Germany,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,86.1937006579
+DEU,Germany,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.5897993526
+DEU,Germany,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.1652066441
+DEU,Germany,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.3941537011
+DEU,Germany,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.0371120928
+DEU,Germany,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.1345169092
 DEU,Germany,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,89.81294133
 DEU,Germany,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.43060973
 DEU,Germany,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.62984383
 DEU,Germany,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,92.4763763
 DEU,Germany,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,93.49999579
-IND,India,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.527532449930946
-IND,India,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.660146377009928
-IND,India,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.53787558175083
-IND,India,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.68648997063625
-IND,India,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.97613649190559
+DEU,Germany,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,94.58132765
+IND,India,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.5275324499
+IND,India,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.660146377
+IND,India,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.5378755818
+IND,India,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.6864899706
+IND,India,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,1.9761364919
 IND,India,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.388099909
-IND,India,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.80549986534254
+IND,India,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.8054998653
 IND,India,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,3.95
 IND,India,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.38
 IND,India,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,5.12
@@ -326,7 +328,7 @@ IND,India,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,1
 IND,India,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,14.89999962
 IND,India,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,16.5
 IND,India,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,18.20000076
-IND,India,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,20.0813000379384
+IND,India,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,20.0813000379
 IND,India,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,29.52350044
 IND,India,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,43.40544313
 IND,India,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,49.2580986
@@ -334,76 +336,77 @@ IND,India,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,5
 IND,India,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,60.25230026
 IND,India,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.9434967
 IND,India,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,70.0
-IDN,Indonesia,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.925563864466858
-IDN,Indonesia,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.01861385948459
-IDN,Indonesia,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.13413573295808
-IDN,Indonesia,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.38701977959476
-IDN,Indonesia,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.60028587633414
-IDN,Indonesia,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,3.60202476259646
-IDN,Indonesia,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.76481313366657
-IDN,Indonesia,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,5.78627472934199
+IDN,Indonesia,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,0.9255638645
+IDN,Indonesia,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.0186138595
+IDN,Indonesia,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.134135733
+IDN,Indonesia,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.3870197796
+IDN,Indonesia,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,2.6002858763
+IDN,Indonesia,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,3.6020247626
+IDN,Indonesia,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,4.7648131337
+IDN,Indonesia,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,5.7862747293
 IDN,Indonesia,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,7.917500019
 IDN,Indonesia,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,6.92
 IDN,Indonesia,2010,Individuals using the Internet (% of population),IT.NET.USER.ZS,10.92
 IDN,Indonesia,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,12.28
 IDN,Indonesia,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,14.52
 IDN,Indonesia,2013,Individuals using the Internet (% of population),IT.NET.USER.ZS,14.94
-IDN,Indonesia,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,17.1431598350566
-IDN,Indonesia,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,22.062742603379
-IDN,Indonesia,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,25.447353701827
-IDN,Indonesia,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,32.335806250688
-IDN,Indonesia,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,39.9046386385762
-IDN,Indonesia,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,47.6906489788375
+IDN,Indonesia,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,17.1431598351
+IDN,Indonesia,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,22.0627426034
+IDN,Indonesia,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,25.4473537018
+IDN,Indonesia,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,32.3358062507
+IDN,Indonesia,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,39.9046386386
+IDN,Indonesia,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,47.6906489788
 IDN,Indonesia,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,53.72649449
 IDN,Indonesia,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,62.10447842
 IDN,Indonesia,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,66.48461277
 IDN,Indonesia,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,69.20836554
 IDN,Indonesia,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,72.78075544
-JPN,Japan,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,29.9907403589142
-JPN,Japan,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,38.5320608612719
-JPN,Japan,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,46.5942011179917
-JPN,Japan,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,48.4352658899653
-JPN,Japan,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,62.3939296327259
-JPN,Japan,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,66.9210661042901
-JPN,Japan,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,68.6852703213795
+IDN,Indonesia,2025,Individuals using the Internet (% of population),IT.NET.USER.ZS,77.63236222
+JPN,Japan,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,29.9907403589
+JPN,Japan,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,38.5320608613
+JPN,Japan,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,46.594201118
+JPN,Japan,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,48.43526589
+JPN,Japan,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,62.3939296327
+JPN,Japan,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,66.9210661043
+JPN,Japan,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,68.6852703214
 JPN,Japan,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,74.3
 JPN,Japan,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,75.4
 JPN,Japan,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,78.0
 JPN,Japan,2010,Individuals using the Internet (% of population),IT.NET.USER.ZS,78.21
-JPN,Japan,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,79.0541135244739
+JPN,Japan,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,79.0541135245
 JPN,Japan,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,79.4964
 JPN,Japan,2013,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.219428911
-JPN,Japan,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,89.1068330166075
-JPN,Japan,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.0580283929962
-JPN,Japan,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,93.1827212821617
-JPN,Japan,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.7265472366635
-JPN,Japan,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.7463508901772
-JPN,Japan,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,92.7303978145525
+JPN,Japan,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,89.1068330166
+JPN,Japan,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.058028393
+JPN,Japan,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,93.1827212822
+JPN,Japan,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.7265472367
+JPN,Japan,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.7463508902
+JPN,Japan,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,92.7303978146
 JPN,Japan,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,90.21945812
 JPN,Japan,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,82.91407928
 JPN,Japan,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,84.92343147
 JPN,Japan,2023,Individuals using the Internet (% of population),IT.NET.USER.ZS,85.00990295
 JPN,Japan,2024,Individuals using the Internet (% of population),IT.NET.USER.ZS,85.54153081
-USA,United States,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,43.0791626375201
-USA,United States,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,49.0808315896951
-USA,United States,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,58.7854038836952
-USA,United States,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,61.6971171244207
-USA,United States,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.7582564759896
+USA,United States,2000,Individuals using the Internet (% of population),IT.NET.USER.ZS,43.0791626375
+USA,United States,2001,Individuals using the Internet (% of population),IT.NET.USER.ZS,49.0808315897
+USA,United States,2002,Individuals using the Internet (% of population),IT.NET.USER.ZS,58.7854038837
+USA,United States,2003,Individuals using the Internet (% of population),IT.NET.USER.ZS,61.6971171244
+USA,United States,2004,Individuals using the Internet (% of population),IT.NET.USER.ZS,64.758256476
 USA,United States,2005,Individuals using the Internet (% of population),IT.NET.USER.ZS,67.9681015
 USA,United States,2006,Individuals using the Internet (% of population),IT.NET.USER.ZS,68.93119812
 USA,United States,2007,Individuals using the Internet (% of population),IT.NET.USER.ZS,75.0
 USA,United States,2008,Individuals using the Internet (% of population),IT.NET.USER.ZS,74.0
 USA,United States,2009,Individuals using the Internet (% of population),IT.NET.USER.ZS,71.0
 USA,United States,2010,Individuals using the Internet (% of population),IT.NET.USER.ZS,71.69
-USA,United States,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,69.7294607619268
+USA,United States,2011,Individuals using the Internet (% of population),IT.NET.USER.ZS,69.7294607619
 USA,United States,2012,Individuals using the Internet (% of population),IT.NET.USER.ZS,74.7
 USA,United States,2013,Individuals using the Internet (% of population),IT.NET.USER.ZS,71.4
 USA,United States,2014,Individuals using the Internet (% of population),IT.NET.USER.ZS,73.0
-USA,United States,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,74.5542024462761
-USA,United States,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,85.5444212887222
-USA,United States,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.2748891687657
-USA,United States,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.498903165152
-USA,United States,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,89.4302848575712
+USA,United States,2015,Individuals using the Internet (% of population),IT.NET.USER.ZS,74.5542024463
+USA,United States,2016,Individuals using the Internet (% of population),IT.NET.USER.ZS,85.5444212887
+USA,United States,2017,Individuals using the Internet (% of population),IT.NET.USER.ZS,87.2748891688
+USA,United States,2018,Individuals using the Internet (% of population),IT.NET.USER.ZS,88.4989031652
+USA,United States,2019,Individuals using the Internet (% of population),IT.NET.USER.ZS,89.4302848576
 USA,United States,2020,Individuals using the Internet (% of population),IT.NET.USER.ZS,90.34470367
 USA,United States,2021,Individuals using the Internet (% of population),IT.NET.USER.ZS,91.2684021
 USA,United States,2022,Individuals using the Internet (% of population),IT.NET.USER.ZS,92.72850037
@@ -712,7 +715,7 @@ DEU,Germany,2021,"Population, total",SP.POP.TOTL,83196078.0
 DEU,Germany,2022,"Population, total",SP.POP.TOTL,83177813.0
 DEU,Germany,2023,"Population, total",SP.POP.TOTL,83287273.0
 DEU,Germany,2024,"Population, total",SP.POP.TOTL,83516593.0
-DEU,Germany,2025,"Population, total",SP.POP.TOTL,83491249.0
+DEU,Germany,2025,"Population, total",SP.POP.TOTL,83522129.0
 IND,India,2000,"Population, total",SP.POP.TOTL,1057922733.0
 IND,India,2001,"Population, total",SP.POP.TOTL,1077898575.0
 IND,India,2002,"Population, total",SP.POP.TOTL,1097600380.0
